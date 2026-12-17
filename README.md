@@ -1,8 +1,8 @@
 # The One Reply That Ends Any Group-Chat Argument
 
-![make.fun](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26.svg)
-![rank](https://make.fun/badge/janiyabautista613/group-chat-reply-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/group-chat-reply-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26.svg)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/janiyabautista613/group-chat-reply-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26/janiyabautista613/group-chat-reply-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26)
 
 Entry for the make.fun bounty
 [u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26](https://make.fun/c/u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26):
